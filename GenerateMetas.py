@@ -11,13 +11,14 @@ DATA = Data()
 STORY = pathlib.Path(DATA.story_files_json)
 SENTENCE = pathlib.Path(DATA.sentence_files_json)
 GRAMMAR = pathlib.Path(DATA.grammar_files_json)
+THESIS = pathlib.Path(DATA.thesis_files_json)
 OUTFILE = DATA.meta
 
 
 def main():
     # Main function
     meta = {}
-    for lang in list(STORY.iterdir()) + list(SENTENCE.iterdir()) + list(GRAMMAR.iterdir()):
+    for lang in list(STORY.iterdir()) + list(SENTENCE.iterdir()) + list(GRAMMAR.iterdir()) + list(THESIS.iterdir()):
         if lang.stem not in meta:
             meta[lang.stem] = {
                 'summary': {
@@ -28,6 +29,7 @@ def main():
                     },
                     "sentence": {"sent_num": 0},
                     "grammar": {"sent_num": 0},
+                    "thesis": {"sent_num": 0},
                     "marker": {}
                 },
                 'text': []
@@ -47,6 +49,10 @@ def main():
             for k in ['iu_num', 'sent_num', 'record_time']:
                 meta[lang.stem]['summary']['story'][k] = round(
                     sum(t[k] for t in meta[lang.stem]['text']), 2)
+        elif 'thesis' in str(lang.absolute()):
+                    for k in ['iu_num', 'sent_num', 'record_time']:
+                        meta[lang.stem]['summary']['thesis'][k] = round(
+                            sum(t[k] for t in meta[lang.stem]['text']), 2)
         
         # Linguistic marker total counts per language
         for _, m in LING:
