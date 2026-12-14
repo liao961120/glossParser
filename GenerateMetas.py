@@ -50,9 +50,8 @@ def main():
                 meta[lang.stem]['summary']['story'][k] = round(
                     sum(t[k] for t in meta[lang.stem]['text']), 2)
         elif 'thesis' in str(lang.absolute()):
-                    for k in ['iu_num', 'sent_num', 'record_time']:
-                        meta[lang.stem]['summary']['thesis'][k] = round(
-                            sum(t[k] for t in meta[lang.stem]['text']), 2)
+                    meta[lang.stem]['summary']['thesis']['sent_num'] = sum(
+                        t['sent_num'] for t in meta[lang.stem]['text'])
         
         # Linguistic marker total counts per language
         for _, m in LING:

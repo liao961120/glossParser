@@ -42,6 +42,7 @@ for txt in tqdm.tqdm(corpus_files):
     path.parent.mkdir(parents=True, exist_ok=True)
 
     # Write file
+    print(path)
     fcontent = drive.get_file_content(txt['id'])
     with open(path, "w", encoding="utf-8") as f:
         f.write(fcontent)
