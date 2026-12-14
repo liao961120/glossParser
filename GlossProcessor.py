@@ -205,6 +205,9 @@ def tokenize_glosses(glosses, filename):
 
         # Tokenize
         ori_lang = ori_lang.strip().split()
+        # Allow specifying free line as a single underscore
+        if len(ori_lang) == 1 and ori_lang[0] == "_":
+            ori_lang = [ "" ]
         tokens = align(ori=rk_gloss.strip(), en=en_gloss.strip(), ch=zh_gloss.strip(), gloss_id=f"{filename}/#{glosses[gloss_id][0]}")
         gloss = [ (tk["ori"], tk["en"], tk["ch"]) for tk in tokens ]
         free = [ l for l in free_lines if l != '' ]
