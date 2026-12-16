@@ -8044,5 +8044,270 @@
 				}
 			}
 		]
+	},
+	"Hlaalua_Hlaalua": {
+		"summary": {
+			"story": {
+				"iu_num": 0,
+				"sent_num": 0,
+				"record_time": 0
+			},
+			"sentence": {
+				"sent_num": 265
+			},
+			"grammar": {
+				"sent_num": 0
+			},
+			"thesis": {
+				"sent_num": 0
+			},
+			"marker": {
+				"AF": 0,
+				"NAF": 0,
+				"PF": 0,
+				"RF": 0,
+				"IF": 0,
+				"BF": 0,
+				"CF": 0,
+				"LF": 0,
+				"GEN": 0
+			}
+		},
+		"text": [
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0325-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-03-25",
+				"sent_num": 16,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0422-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-04-22",
+				"sent_num": 15,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0401-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-04-01",
+				"sent_num": 11,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0429-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-04-29",
+				"sent_num": 18,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0517-Ken",
+				"type": "Sentence",
+				"speaker": "游〇〇〇〇, 1978",
+				"collected": "2025-05-17",
+				"sent_num": 25,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0408-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-04-08",
+				"sent_num": 21,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0318-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-03-18",
+				"sent_num": 13,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0311-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-03-11",
+				"sent_num": 13,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0506-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-05-06",
+				"sent_num": 23,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0515-Ken",
+				"type": "Sentence",
+				"speaker": "游〇〇〇〇, 1948",
+				"collected": "2025-05-15",
+				"sent_num": 8,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0518a-Ken",
+				"type": "Sentence",
+				"speaker": "游〇〇〇〇, 1948",
+				"collected": "2025-05-18",
+				"sent_num": 52,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0518b-Ken",
+				"type": "Sentence",
+				"speaker": "游〇〇〇〇, 1978",
+				"collected": "2025-05-18",
+				"sent_num": 33,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			},
+			{
+				"file": "Hlaalua_Hlaalua/hlaalua-0415-Ken",
+				"type": "Sentence",
+				"speaker": "葛〇〇, 1992",
+				"collected": "2025-04-15",
+				"sent_num": 17,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 0
+				}
+			}
+		]
 	}
 }
