@@ -2206,6 +2206,79 @@
 			}
 		]
 	},
+	"Puyuma_Kasavakan": {
+		"summary": {
+			"story": {
+				"iu_num": 215,
+				"sent_num": 129,
+				"record_time": 522.55
+			},
+			"sentence": {
+				"sent_num": 0
+			},
+			"grammar": {
+				"sent_num": 0
+			},
+			"thesis": {
+				"sent_num": 0
+			},
+			"marker": {
+				"AF": 0,
+				"NAF": 0,
+				"PF": 0,
+				"RF": 0,
+				"IF": 0,
+				"BF": 0,
+				"CF": 0,
+				"LF": 0,
+				"GEN": 34
+			}
+		},
+		"text": [
+			{
+				"file": "Puyuma_Kasavakan/PuyKasNr-pondsnail2013_Haceko",
+				"type": "story (Narrative)",
+				"speaker": "female, 1935",
+				"collected": "2013",
+				"topic": "story of the pond snail",
+				"iu_num": 88,
+				"sent_num": 70,
+				"record_time": 213.08,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 23
+				}
+			},
+			{
+				"file": "Puyuma_Kasavakan/PuyKasNr-frog2013_Haceko",
+				"type": "story (Narrative)",
+				"speaker": "female, 1935",
+				"collected": "2013",
+				"topic": "frog story",
+				"iu_num": 127,
+				"sent_num": 59,
+				"record_time": 309.47,
+				"marker": {
+					"AF": 0,
+					"NAF": 0,
+					"PF": 0,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 0,
+					"GEN": 11
+				}
+			}
+		]
+	},
 	"Atayal_Mayrinax": {
 		"summary": {
 			"story": {
