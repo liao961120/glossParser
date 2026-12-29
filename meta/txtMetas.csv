@@ -126,6 +126,7 @@ Atayal_Mayrinax/AtaNr-dailylife3_Tauyu,Atayal_Mayrinax,Narrative,Daily Life 3,"�
 Atayal_Mayrinax/AtaNr-dailylife1_Iwan,Atayal_Mayrinax,Narrative,Daily Life 1,"劉〇〇, female",2011-04-01,2013-1-25,NA,79,21,0:02:38
 Atayal_Mayrinax/AtaNr-dailylife2_Iwan,Atayal_Mayrinax,Narrative,Daily Life 2,"劉〇〇, female",2011-04-01,2013-1-25,NA,43,9,0:01:24
 Atayal_Mayrinax/AtaNr-moving_Takun,Atayal_Mayrinax,Narrative,Moving 1,"劉〇〇, male, 1946",2011-04-01,2014-2-27,NA,180,57,0:07:41
+Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021,Paiwan_Paiwan,Narrative,frog_kaljalju,"許〇〇, female, 1961",2022-10-21,none,NA,168,109,0:08:58
 Paiwan_Paiwan/PwnNr_frog_alui_20221023,Paiwan_Paiwan,narrative,frog,"郭〇〇, female, 1952",2022-10-23,2026-05-02,NA,55,50,0:05:13
 Paiwan_Paiwan/PwnNr_pear_sawniyaw_20221108,Paiwan_Paiwan,Narrative,pear_sawniyaw,"邱〇〇, female, 1963",2022-11-08,2026-11-20,NA,84,50,0:08:20
 Paiwan_Paiwan/PwnNr_pear_kaljalju_20221021,Paiwan_Paiwan,Narrative,pear_kaljalju,"許〇〇, female, 1961",2022-10-21,none,NA,112,52,0:05:47
@@ -135,6 +136,7 @@ Paiwan_Paiwan/PwnNr_frog_naluku_20240101,Paiwan_Paiwan,narrative,frog,"郭〇〇
 Paiwan_Paiwan/PwnNr_my_life_in_taipei_sawniyaw_20240317,Paiwan_Paiwan,narrative,my life in Taipei,"邱〇〇, female, 1963",2024-03-17,2026-05-30,NA,162,105,0:10:37
 Paiwan_Paiwan/PwnNr_frog_ranaw_20221211,Paiwan_Paiwan,narrative,frog,"高〇〇, female, 1959",2022-12-11,2026-05-03,NA,61,48,0:04:53
 Paiwan_Paiwan/PwnNr_childhood_sawniyaw_20221108,Paiwan_Paiwan,Narrative,Childhood,"邱〇〇, 1963",2022-11-08,2026-05-10,NA,92,91,0:11:37
+Paiwan_Paiwan/PwnNr_palji_cunuq_20231001,Paiwan_Paiwan,narrative,Palji,"蔡〇〇, male, 1935",2023-10-01,2026-05-02,NA,43,43,0:03:35
 Paiwan_Paiwan/PwnNr_frog_tjuku_20240113,Paiwan_Paiwan,narrative,frog,"柯〇〇, female, 1955",2024-01-13,2026-05-03,NA,68,45,0:04:36
 Paiwan_Paiwan/PwnNr_pear_pali_20221023,Paiwan_Paiwan,narrative,pear,"郭〇〇, male, 1957",2022-10-23,2026-05-09,NA,90,64,0:04:16
 Paiwan_Paiwan/PwnNr_my_mother_sawniyaw_20230106,Paiwan_Paiwan,narrative,my mother,"邱〇〇, female, 1963",2023-01-06,2026-05-10,NA,64,42,0:04:47
@@ -142,11 +144,15 @@ Paiwan_Paiwan/PwnNr_pear_ranaw_20221211,Paiwan_Paiwan,narrative,pear,"高〇〇,
 Paiwan_Paiwan/PwnNr_frog_Sawniyaw_20221108,Paiwan_Paiwan,Narrative,frog_sawniyaw,"邱〇〇, female, 1963",2022-11-08,none,NA,187,112,0:13:04
 Paiwan_Paiwan/PwnNr_Frog_kaljalju_lai_20221205,Paiwan_Paiwan,Narrative,frog_kaljalju_賴鳳英,female,2022-12-05,2026-11-19,NA,75,35,0:05:59
 Paiwan_Paiwan/PwnNr_my_life_tjuku_20240113,Paiwan_Paiwan,narrative,my life,"柯〇〇, female, 1955",2024-01-13,2026-06-01,NA,69,49,0:03:53
+Paiwan_Paiwan/PwnNr_who_to_marry_tjuku_20240113,Paiwan_Paiwan,narrative,who to marry?,"柯〇〇, female, 1955",2024-01-13,2026-05-02,NA,32,32,0:03:33
 Paiwan_Paiwan/PwnNr_who_to_marry_naluku_20240101,Paiwan_Paiwan,narrative,who to marry,"郭〇〇, female, 1958",2024-01-01,2026-05-02,NA,43,43,0:07:25
+Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310,Paiwan_Paiwan,narrative,farm work,"柯〇〇, female, 1955",2024-03-10,2026-06-01,NA,90,78,0:05:39
 Paiwan_Paiwan/PwnNr_pear_naluku_20211218,Paiwan_Paiwan,narrative,pear,"郭〇〇, female, 1952",2021-12-18,2026-05-04,NA,85,65,0:05:40
 Paiwan_Paiwan/PwnNr_party_food_naluku_20240101,Paiwan_Paiwan,narrative,party food,"郭〇〇, female, 1958",2024-01-01,2026-05-02,NA,33,32,0:05:00
+Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108,Paiwan_Paiwan,Narrative,frog_sawniyaw,"邱〇〇, female, 1963",2022-11-08,none,NA,187,112,0:13:04
 Paiwan_Paiwan/PwnNr_linban_naluku_20240101,Paiwan_Paiwan,narrative,lin ban,"郭〇〇, female, 1958",2024-01-01,2026-05-30,NA,104,82,0:05:53
 Paiwan_Paiwan/PwnNr_pear_alui_20221023,Paiwan_Paiwan,narrative,pear,"郭〇〇, female, 1952",2022-10-23,2026-05-03,NA,43,35,0:02:33
+Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205,Paiwan_Paiwan,Narrative,frog_kaljalju_賴鳳英,female,2022-12-05,2026-11-19,NA,75,35,0:05:59
 Paiwan_Paiwan/PwnNr_draki_cunuq_20231001,Paiwan_Paiwan,narrative,Draki,"蔡〇〇, male, 1935",2023-10-01,2026-05-31,NA,73,55,0:03:42
 Tsou_Tsou/TsouNr-pear-An,Tsou_Tsou,Narrative,Pear Story 2,"安〇〇, male",NA,2013-11-18,NA,109,29,0:02:41
 Tsou_Tsou/TsouNr-pear-story-3,Tsou_Tsou,Narrative,Pear Story 3,"鄭〇〇, male",NA,2013-11-18,NA,124,33,0:00:00

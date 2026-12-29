@@ -1,4 +1,4 @@
-2026-12-18 14:11:51
+2026-12-29 12:06:03
 
 INVALID GLOSS formatting:				raw-data/thesis/Rukai_Vedai/Adverbial_Constructions_in_Budai_Rukai_Shih_2022_NTU_MA_Thesis.txt/#66
 INVALID GLOSS formatting:				raw-data/thesis/Rukai_Vedai/Adverbial_Constructions_in_Budai_Rukai_Shih_2022_NTU_MA_Thesis.txt/#180
@@ -84,6 +84,23 @@ Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_naluku_20240101.txt/#30
 INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_naluku_20240101.txt/#31
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_naluku_20240101.txt/#43
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#33
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#40
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#50
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#53
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#57
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#59
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#62
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#70
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#71
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#73
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#75
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#77
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#82
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#85
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#89
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#95
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310.txt/#101
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life_naluku_20240407.txt/#34
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life_naluku_20240407.txt/#37
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life_naluku_20240407.txt/#71
@@ -125,11 +142,56 @@ Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_tj
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_babies_kaljalju_20231204.txt/#21
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_babies_kaljalju_20231204.txt/#76
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_babies_kaljalju_20231204.txt/#100
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#22
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#23
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#24
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#38
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#43
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#51
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#64
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205.txt/#66
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_ranaw_20221211.txt/#1
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_ranaw_20221211.txt/#54
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_pear_naluku_20211218.txt/#3
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_pear_naluku_20211218.txt/#41
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_pear_naluku_20211218.txt/#56
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#3 
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#10
+INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#12
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#25
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#31
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#34
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#36
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#39
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#50
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#52
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#55
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#90
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#99
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#101
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#108
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#109
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#114
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#115
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#120
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#121
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#131
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#134
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#135
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#144
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#146
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#147
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#148
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#155
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#159
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#161
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#162
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#165
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#169
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#177
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#179
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#182
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108.txt/#183
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_mother_sawniyaw_20230106.txt/#33
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_mother_sawniyaw_20230106.txt/#38
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_mother_sawniyaw_20230106.txt/#52
@@ -138,6 +200,11 @@ Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_na
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_naluku_20240101.txt/#25
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_naluku_20240101.txt/#31
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_naluku_20240101.txt/#60
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021.txt/#42
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021.txt/#99
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021.txt/#111
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021.txt/#131
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021.txt/#151
 INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_frog_Sawniyaw_20221108.txt/#3 
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_frog_Sawniyaw_20221108.txt/#10
 INVALID GLOSS formatting:				raw-data/story/Paiwan_Paiwan/PwnNr_frog_Sawniyaw_20221108.txt/#12
@@ -179,6 +246,10 @@ Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life_tjuku_20240113.txt/#17
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life_tjuku_20240113.txt/#27
 Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_my_life_tjuku_20240113.txt/#61
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_tjuku_20240113.txt/#4
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_tjuku_20240113.txt/#11
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_tjuku_20240113.txt/#26
+Diff. num of tokens in EN & CH annot:	raw-data/story/Paiwan_Paiwan/PwnNr_who_to_marry_tjuku_20240113.txt/#29
 Diff. num of tokens in EN & CH annot:	raw-data/story/Tsou_Tsou/TsouNr-pear-zheng-2.txt/#8
 Diff. num of tokens in EN & CH annot:	raw-data/story/Tsou_Tsou/TsouNr-pear-zheng-2.txt/#48
 Diff. num of tokens in EN & CH annot:	raw-data/story/Tsou_Tsou/TsouNr-pear-zheng-2.txt/#84

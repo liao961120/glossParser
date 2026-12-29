@@ -2599,9 +2599,9 @@
 	"Paiwan_Paiwan": {
 		"summary": {
 			"story": {
-				"iu_num": 2175,
-				"sent_num": 1477,
-				"record_time": 8926.46
+				"iu_num": 2770,
+				"sent_num": 1886,
+				"record_time": 11378.78
 			},
 			"sentence": {
 				"sent_num": 0
@@ -2613,18 +2613,40 @@
 				"sent_num": 0
 			},
 			"marker": {
-				"AF": 1008,
+				"AF": 1232,
 				"NAF": 0,
-				"PF": 293,
-				"RF": 100,
+				"PF": 387,
+				"RF": 120,
 				"IF": 0,
 				"BF": 0,
 				"CF": 0,
-				"LF": 266,
-				"GEN": 648
+				"LF": 329,
+				"GEN": 798
 			}
 		},
 		"text": [
+			{
+				"file": "Paiwan_Paiwan/PwnNr_frog_kaljalju_20221021",
+				"type": "Narrative",
+				"speaker": "許〇〇, female, 1961",
+				"collected": "2022-10-21",
+				"revised": "none",
+				"topic": "frog_kaljalju",
+				"iu_num": 168,
+				"sent_num": 109,
+				"record_time": 538.63,
+				"marker": {
+					"AF": 30,
+					"NAF": 0,
+					"PF": 14,
+					"RF": 3,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 4,
+					"GEN": 34
+				}
+			},
 			{
 				"file": "Paiwan_Paiwan/PwnNr_frog_alui_20221023",
 				"type": "narrative",
@@ -2824,6 +2846,28 @@
 				}
 			},
 			{
+				"file": "Paiwan_Paiwan/PwnNr_palji_cunuq_20231001",
+				"type": "narrative",
+				"speaker": "蔡〇〇, male, 1935",
+				"collected": "2023-10-01",
+				"revised": "2026-05-02",
+				"topic": "Palji",
+				"iu_num": 43,
+				"sent_num": 43,
+				"record_time": 215.838,
+				"marker": {
+					"AF": 66,
+					"NAF": 0,
+					"PF": 4,
+					"RF": 5,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 4,
+					"GEN": 9
+				}
+			},
+			{
 				"file": "Paiwan_Paiwan/PwnNr_frog_tjuku_20240113",
 				"type": "narrative",
 				"speaker": "柯〇〇, female, 1955",
@@ -2978,6 +3022,28 @@
 				}
 			},
 			{
+				"file": "Paiwan_Paiwan/PwnNr_who_to_marry_tjuku_20240113",
+				"type": "narrative",
+				"speaker": "柯〇〇, female, 1955",
+				"collected": "2024-01-13",
+				"revised": "2026-05-02",
+				"topic": "who to marry?",
+				"iu_num": 32,
+				"sent_num": 32,
+				"record_time": 213.557,
+				"marker": {
+					"AF": 22,
+					"NAF": 0,
+					"PF": 2,
+					"RF": 2,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 5,
+					"GEN": 12
+				}
+			},
+			{
 				"file": "Paiwan_Paiwan/PwnNr_who_to_marry_naluku_20240101",
 				"type": "narrative",
 				"speaker": "郭〇〇, female, 1958",
@@ -2997,6 +3063,28 @@
 					"CF": 0,
 					"LF": 5,
 					"GEN": 19
+				}
+			},
+			{
+				"file": "Paiwan_Paiwan/PwnNr_farm_work_tjuku_20240310",
+				"type": "narrative",
+				"speaker": "柯〇〇, female, 1955",
+				"collected": "2024-03-10",
+				"revised": "2026-06-01",
+				"topic": "farm work",
+				"iu_num": 90,
+				"sent_num": 78,
+				"record_time": 339.552,
+				"marker": {
+					"AF": 23,
+					"NAF": 0,
+					"PF": 25,
+					"RF": 9,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 20,
+					"GEN": 41
 				}
 			},
 			{
@@ -3044,6 +3132,28 @@
 				}
 			},
 			{
+				"file": "Paiwan_Paiwan/PwnNr_frog_sawniyaw_20221108",
+				"type": "Narrative",
+				"speaker": "邱〇〇, female, 1963",
+				"collected": "2022-11-08",
+				"revised": "none",
+				"topic": "frog_sawniyaw",
+				"iu_num": 187,
+				"sent_num": 112,
+				"record_time": 784.98,
+				"marker": {
+					"AF": 57,
+					"NAF": 0,
+					"PF": 38,
+					"RF": 0,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 28,
+					"GEN": 36
+				}
+			},
+			{
 				"file": "Paiwan_Paiwan/PwnNr_linban_naluku_20240101",
 				"type": "narrative",
 				"speaker": "郭〇〇, female, 1958",
@@ -3085,6 +3195,28 @@
 					"CF": 0,
 					"LF": 2,
 					"GEN": 13
+				}
+			},
+			{
+				"file": "Paiwan_Paiwan/PwnNr_frog_kaljalju_lai_20221205",
+				"type": "Narrative",
+				"speaker": "female",
+				"collected": "2022-12-05",
+				"revised": "2026-11-19",
+				"topic": "frog_kaljalju_賴鳳英",
+				"iu_num": 75,
+				"sent_num": 35,
+				"record_time": 359.765,
+				"marker": {
+					"AF": 26,
+					"NAF": 0,
+					"PF": 11,
+					"RF": 1,
+					"IF": 0,
+					"BF": 0,
+					"CF": 0,
+					"LF": 2,
+					"GEN": 18
 				}
 			},
 			{
