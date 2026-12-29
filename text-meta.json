@@ -2599,9 +2599,9 @@
 	"Paiwan_Paiwan": {
 		"summary": {
 			"story": {
-				"iu_num": 2770,
-				"sent_num": 1886,
-				"record_time": 11378.78
+				"iu_num": 2508,
+				"sent_num": 1739,
+				"record_time": 10234.03
 			},
 			"sentence": {
 				"sent_num": 0
@@ -2613,15 +2613,15 @@
 				"sent_num": 0
 			},
 			"marker": {
-				"AF": 1232,
+				"AF": 1149,
 				"NAF": 0,
-				"PF": 387,
-				"RF": 120,
+				"PF": 338,
+				"RF": 119,
 				"IF": 0,
 				"BF": 0,
 				"CF": 0,
-				"LF": 329,
-				"GEN": 798
+				"LF": 299,
+				"GEN": 744
 			}
 		},
 		"text": [
@@ -2953,50 +2953,6 @@
 					"CF": 0,
 					"LF": 5,
 					"GEN": 8
-				}
-			},
-			{
-				"file": "Paiwan_Paiwan/PwnNr_frog_Sawniyaw_20221108",
-				"type": "Narrative",
-				"speaker": "邱〇〇, female, 1963",
-				"collected": "2022-11-08",
-				"revised": "none",
-				"topic": "frog_sawniyaw",
-				"iu_num": 187,
-				"sent_num": 112,
-				"record_time": 784.98,
-				"marker": {
-					"AF": 57,
-					"NAF": 0,
-					"PF": 38,
-					"RF": 0,
-					"IF": 0,
-					"BF": 0,
-					"CF": 0,
-					"LF": 28,
-					"GEN": 36
-				}
-			},
-			{
-				"file": "Paiwan_Paiwan/PwnNr_Frog_kaljalju_lai_20221205",
-				"type": "Narrative",
-				"speaker": "female",
-				"collected": "2022-12-05",
-				"revised": "2026-11-19",
-				"topic": "frog_kaljalju_賴鳳英",
-				"iu_num": 75,
-				"sent_num": 35,
-				"record_time": 359.765,
-				"marker": {
-					"AF": 26,
-					"NAF": 0,
-					"PF": 11,
-					"RF": 1,
-					"IF": 0,
-					"BF": 0,
-					"CF": 0,
-					"LF": 2,
-					"GEN": 18
 				}
 			},
 			{
